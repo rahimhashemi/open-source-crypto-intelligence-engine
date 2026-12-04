@@ -1,10 +1,13 @@
 # Open-source Crypto Intelligence Engine
 
-Java 21 / Spring Boot / PostgreSQL starter for a crypto market intelligence backend.
+[![Java CI with Maven](https://github.com/rahimhashemi/open-source-crypto-intelligence-engine/actions/workflows/maven.yml/badge.svg?branch=master)](https://github.com/rahimhashemi/open-source-crypto-intelligence-engine/actions/workflows/maven.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+A Java 21 and Spring Boot backend for collecting, validating, and storing cryptocurrency market data. The project is an early-stage engineering foundation for a market-intelligence platform, not a finished analytics or trading product.
 
 ## Current status
 
-This repository currently provides:
+The implemented scope is deliberately limited to market-data ingestion and retrieval. The repository currently provides:
 - A Spring Boot REST application with `GET /health`.
 - Swagger UI and OpenAPI documentation.
 - Flyway migrations for `candle` and `score_snapshot`.
